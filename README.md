@@ -170,3 +170,4 @@ res = methods_sfld(L_array, E_array, DEFAULT_O2A_SLEFT, DEFAULT_O2A_SRIGHT)
 print("F, R =", res["PointsFLD"])
 ```
 # OmniSpectrometer_python
+# OmniSpectrometer_python
