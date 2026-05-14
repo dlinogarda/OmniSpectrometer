@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//tmp/mlapp_extract/matlab/**)",
+      "Bash(python3 *)",
+      "Bash(pip install *)",
+      "Bash(grep -v \"\\\\.m$\\\\|\\\\.asv$\")",
+      "Bash(mv -v /home/lgd/SpectroMeter/README_PYTHON.md /home/lgd/SpectroMeter/README.md)",
+      "Bash(rm -rf /tmp/mlapp_extract)"
+    ]
+  }
+}

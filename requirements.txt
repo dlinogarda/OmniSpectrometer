@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+pvlib>=0.10
+PySide6>=6.5
+pyqtgraph>=0.13
+
+# Hardware backends — install ONE (or both):
+#   OmniDriver (recommended for parity with MATLAB; requires a working Java JRE/JDK):
+JPype1>=1.4
+#   …or the pure-Python USB driver (no Java needed):
+seabreeze>=2.4
