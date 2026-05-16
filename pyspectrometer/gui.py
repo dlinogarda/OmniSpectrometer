@@ -23,12 +23,23 @@ from scipy.interpolate import CubicSpline
 from PySide6 import QtCore, QtGui, QtWidgets
 import pyqtgraph as pg
 
-from . import sif_tools as sif
-from .ci import cloudiness_index
-from .par import par as compute_par
-from .spa import solar_position, is_daytime
-from .read_txt import read_lamp_file, read_txt_files
-from .omni_driver import SpectrometerManager, connect
+if __package__ in (None, ""):
+    # Allows running this file directly (e.g. Spyder's %runfile) by making
+    # the parent directory importable as the `pyspectrometer` package.
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    from pyspectrometer import sif_tools as sif
+    from pyspectrometer.ci import cloudiness_index
+    from pyspectrometer.par import par as compute_par
+    from pyspectrometer.spa import solar_position, is_daytime
+    from pyspectrometer.read_txt import read_lamp_file, read_txt_files
+    from pyspectrometer.omni_driver import SpectrometerManager, connect
+else:
+    from . import sif_tools as sif
+    from .ci import cloudiness_index
+    from .par import par as compute_par
+    from .spa import solar_position, is_daytime
+    from .read_txt import read_lamp_file, read_txt_files
+    from .omni_driver import SpectrometerManager, connect
 
 
 # ---------------------------------------------------------------------------
